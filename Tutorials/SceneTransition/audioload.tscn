@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://dvbc46yjd782f"]
+
+[ext_resource type="AudioStream" uid="uid://8bs7xduohxq7" path="res://Assets/time_for_adventure.mp3" id="1_8o6yx"]
+
+[node name="AudioStreamPlayer" type="AudioStreamPlayer"]
+stream = ExtResource("1_8o6yx")
